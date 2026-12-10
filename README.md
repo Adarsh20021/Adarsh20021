@@ -1,121 +1,119 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Adarsh%20Kulkarni&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20C%2B%2B%20Systems&descAlignY=58&descSize=18" width="100%"/>
+<img src="./banner.svg" width="100%" alt="The case files of Adarsh Kulkarni"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer+Intern+%40+CloudZen+Software+Labs;Building+REST+APIs+with+Node.js+%26+FastAPI;Writing+multithreaded+C%2B%2B17+for+fun;Grinding+DSA+in+C%2B%2B+every+day;B.Tech+CSE+'27+%40+MSRUAS%2C+Bangalore" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=20&pause=1200&color=B89B5E&center=true&vCenter=true&width=700&lines=%22Data!+Data!+Data!+I+cannot+make+bricks+without+clay.%22;Investigating+bugs+since+2023;Currently+on+assignment+at+CloudZen+Software+Labs;Deducing+O(n+log+n)+from+the+smallest+clues" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/adarsh-kulkarni-08734037b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:adarshkulkarni21@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=Adarsh20021&style=for-the-badge&color=0e75b6&label=Profile+Views"/>
+<a href="https://www.linkedin.com/in/adarsh-kulkarni-08734037b/"><img src="https://img.shields.io/badge/LinkedIn-2b2319?style=for-the-badge&logo=linkedin&logoColor=B89B5E"/></a>
+<a href="mailto:adarshkulkarni21@gmail.com"><img src="https://img.shields.io/badge/Send_a_telegram-2b2319?style=for-the-badge&logo=gmail&logoColor=B89B5E"/></a>
+<img src="https://komarev.com/ghpvc/?username=Adarsh20021&style=for-the-badge&color=8a6d3b&label=Visitors+to+221B"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🔍 The Detective
 
-```cpp
-class AdarshKulkarni {
-public:
-    std::string role      = "Software Developer Intern @ CloudZen Software Labs";
-    std::string education = "B.Tech CSE @ M S Ramaiah University of Applied Sciences ('27)";
-    std::string location  = "Bangalore, India";
+| | |
+|---|---|
+| **Name** | Adarsh Kulkarni |
+| **Occupation** | Software Developer Intern @ CloudZen Software Labs |
+| **Training** | B.Tech CSE, M S Ramaiah University of Applied Sciences ('27) |
+| **Base of operations** | Bangalore (221B was taken) |
+| **Methods** | REST APIs, full-stack web apps, multithreaded C++ |
+| **Current investigations** | FastAPI services at work · daily DSA in C++ · an AI memory assistant |
+| **Known weakness** | Cannot leave a race condition unsolved |
 
-    std::vector<std::string> buildsWith = {
-        "Node.js", "Express", "FastAPI", "React", "MongoDB", "C++17"
-    };
-
-    std::vector<std::string> currentlyDoing = {
-        "Shipping FastAPI services at my internship",
-        "Solving DSA problems in C++ daily",
-        "Building an AI-based dementia memory assistant (capstone)"
-    };
-
-    std::string funFact = "I enjoy going one layer below the framework: threads, memory, compilers.";
-};
-```
+> *"You see, but you do not observe."* I read stack traces the way Holmes reads mud on a boot.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 The Detective's Toolkit
 
 <div align="center">
 
-**Languages**
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,py,mysql&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,ts,py,mysql&perline=8" />
+**Backend and frontend**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,react,nextjs,html,css&theme=dark" />
 
-**Backend & Frontend**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,react,nextjs,html,css&perline=8" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,cmake,postman,vscode&perline=8" />
+**Records and instruments**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,git,github,cmake,postman,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 📁 Solved Cases
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ CAN Bus Vehicle Telemetry Simulator
-Multithreaded **C++17** simulator: ECU threads encode speed, RPM and temperature into 11-bit-ID CAN frames.
+### Case #001: The Adventure of the Deadlocked Threads
+*CAN Bus Vehicle Telemetry Simulator · C++17*
 
-- Hand-written, templated **thread-safe ring buffer**
-- Priority-queue **bus arbitration** (lowest ID wins)
+ECU threads were racing to send speed, RPM and temperature over a shared bus. I brought order:
+
+- A hand-written, templated **thread-safe ring buffer**
+- **Bus arbitration** by priority queue (lowest ID wins, ties by arrival)
 - RAII clean shutdown, fault injection, latency stats
-- ✅ **67 tests** under AddressSanitizer + ThreadSanitizer
+- **67 tests** passed under AddressSanitizer and ThreadSanitizer
 
-`C++17` `std::thread` `CMake` `CTest`
+**Verdict:** no data race survived.
 
-<a href="https://github.com/Adarsh20021/CAN-Bus-Simulator"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github"/></a>
+<a href="https://github.com/Adarsh20021/CAN-Bus-Simulator"><img src="https://img.shields.io/badge/Read_the_case_file-2b2319?style=flat-square&logo=github&logoColor=B89B5E"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🏡 WanderLust
-Full-stack **vacation rental platform** with listings, role-based access and reviews on an MVC architecture.
+### Case #002: The Case of the Wandering Listings
+*WanderLust · Node.js, Express, MongoDB*
 
-- RESTful APIs with **JWT authentication**
+A vacation rental platform needed listings, reviews and someone to guard the door:
+
+- RESTful APIs behind **JWT authentication**
+- Role-based access on an MVC architecture
 - MongoDB schemas built for cross-entity queries
-- Deployed: backend on Render, frontend on Netlify
+- Deployed on Render and Netlify
 
-`Node.js` `Express` `MongoDB` `EJS` `JWT`
+**Verdict:** live and taking guests.
 
-<a href="https://github.com/Adarsh20021/WanderLust"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github"/></a>
-<a href="https://wanderlust-project-82cr.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-46E3B7?style=flat-square&logo=render&logoColor=black"/></a>
+<a href="https://github.com/Adarsh20021/WanderLust"><img src="https://img.shields.io/badge/Read_the_case_file-2b2319?style=flat-square&logo=github&logoColor=B89B5E"/></a>
+<a href="https://wanderlust-project-82cr.onrender.com"><img src="https://img.shields.io/badge/Visit_the_scene-8a6d3b?style=flat-square&logo=render&logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 AI-Based Dementia Memory Assistant
-Final-year capstone (team of 4): a web app that uses **face recognition** to help people with dementia recognise familiar faces and recall context.
+### Case #003: A Study in Syntax
+*Mini-C Compiler Front End · Python, PLY*
 
-`React` `Express` `MongoDB` `LLM API`
+Every token a suspect, every grammar rule an alibi:
 
-🚧 *In progress*
+- Lexer, grammar-driven parser, scope-aware semantic analyzer
+- Symbol table and three-address code (quadruples)
+- Structured lexical, syntax and semantic error reports
+
+**Verdict:** the source code confessed.
+
+<a href="https://github.com/Adarsh20021/Mini-Compiler"><img src="https://img.shields.io/badge/Read_the_case_file-2b2319?style=flat-square&logo=github&logoColor=B89B5E"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🔤 Mini-C Compiler Front End
-Compiler front end for a C subset: **lexer, parser, semantic analyzer**, symbol table and three-address code (quadruples).
+### Case #004: The Adventure of the Forgotten Faces
+*AI-Based Dementia Memory Assistant · React, Express, MongoDB*
 
-`Python` `PLY (Lex/Yacc)` `Compiler Design`
+Final-year capstone with a team of four: a web app that uses **face recognition** to help people with dementia recognise familiar faces and recall who they are.
 
-<a href="https://github.com/Adarsh20021/Mini-Compiler"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github"/></a>
+**Status:** 🕯️ *investigation ongoing*
 
 </td>
 </tr>
@@ -123,29 +121,29 @@ Compiler front end for a C subset: **lexer, parser, semantic analyzer**, symbol 
 
 ---
 
-## 📊 GitHub Stats
+## 🧪 The Evidence Board
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Adarsh20021&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh20021&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Adarsh20021&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=1b1712&title_color=f2e6c9&text_color=d8c7a0&icon_color=b89b5e&custom_title=Evidence%20Collected" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adarsh20021&layout=compact&hide_border=true&langs_count=6&bg_color=1b1712&title_color=f2e6c9&text_color=d8c7a0&custom_title=Languages%20of%20the%20Accused" />
 
-<img src="https://streak-stats.demolab.com?user=Adarsh20021&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Adarsh20021&hide_border=true&background=1B1712&ring=B89B5E&fire=9C3A26&currStreakNum=F2E6C9&sideNums=F2E6C9&currStreakLabel=B89B5E&sideLabels=D8C7A0&dates=8D7A56&stroke=3A3024" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adarsh20021&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Adarsh20021&hide_border=true&area=true&bg_color=1b1712&color=d8c7a0&line=b89b5e&point=f2e6c9&area_color=8a6d3b&title_color=f2e6c9&custom_title=Movements%20of%20the%20Suspect" width="100%" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐾 Following the Trail
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adarsh20021/Adarsh20021/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adarsh20021/Adarsh20021/output/github-snake.svg" />
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Adarsh20021/Adarsh20021/output/github-snake.svg" />
+  <img alt="Following the trail of my contributions" src="https://raw.githubusercontent.com/Adarsh20021/Adarsh20021/output/github-snake.svg" />
 </picture>
 
 </div>
@@ -154,9 +152,9 @@ Compiler front end for a C subset: **lexer, parser, semantic analyzer**, symbol 
 
 <div align="center">
 
-### 💬 Let's connect
-Open to conversations about **backend engineering, systems programming and DSA**.
+### 🕯️ Have a case for me?
+I'm interested in **backend engineering, systems programming and DSA**. Send word to 221B (or LinkedIn).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+*"The game is afoot."*
 
 </div>
