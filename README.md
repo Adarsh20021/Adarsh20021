@@ -11,7 +11,7 @@
 
 ### About me
 
-Hi, I'm Adarsh. I'm a final-year CSE student at MSRUAS, Bangalore, and currently a software developer intern at CloudZen Software Labs, where I work with FastAPI.
+Hi, I'm Adarsh. I'm a final-year CSE student, and currently a software developer intern at CloudZen Software Labs, where I work with FastAPI.
 
 I mostly build backend and full-stack stuff, but I also like digging into lower-level C++ (threads, memory, that kind of thing). These days I'm solving DSA problems in C++ and working on my final-year project.
 
